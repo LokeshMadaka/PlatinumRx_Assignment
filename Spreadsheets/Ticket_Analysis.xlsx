@@ -1,0 +1,5 @@
+=IF(INT(B2) = INT(C2), 1, 0)
+=IF(AND(INT(B2) = INT(C2), HOUR(B2) = HOUR(C2)), 1, 0)
+=INDEX(ticket!$B$2:$B$1000, MATCH(A2, ticket!$E$2:$E$1000, 0))
+=SUMIFS(ticket!$F:$F, ticket!$D:$D, $A2)
+=SUMIFS(ticket!$G:$G, ticket!$D:$D, $A2)
